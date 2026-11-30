@@ -159,7 +159,7 @@
   "contact": {
     "subtitle": "Open to cybersecurity collaboration, solution partnerships, and professional networking.",
     "cards": [
-      { "icon": "fas fa-envelope", "title": "Email", "text": "RatChng@hotmail.com", "href": "mailto:RatChng@hotmail.com" },
+      { "icon": "fas fa-envelope", "title": "Email", "text": "Rattanapol.c@hotmail.com", "href": "mailto:Rattanapol.c@hotmail.com" },
       { "icon": "fab fa-linkedin", "title": "LinkedIn", "text": "/in/rattanapol", "href": "https://www.linkedin.com/in/rattanapol" },
       { "icon": "fab fa-github", "title": "GitHub", "text": "Ratanapol-Pon", "href": "https://github.com/Ratanapol-Pon" },
       { "icon": "fas fa-phone", "title": "Phone", "text": "065-951-9065", "href": "tel:+66659519065" }
