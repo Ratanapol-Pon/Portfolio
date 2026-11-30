@@ -2,9 +2,9 @@
   "_notes": {
     "about": "Single source of truth for site copy. Edit this file to update the site - no HTML changes needed. Fields ending in 'Html' are injected as HTML, so keep tags balanced."
   },
-  "lastUpdated": "September 2026",
+  "lastUpdated": "November 2026",
   "hero": {
-    "bioHtml": "I help organizations clarify their cybersecurity needs, evaluate solutions, and make informed security decisions. My technical work includes detection engineering, cloud log analysis, and threat intelligence.",
+    "bioHtml": "I help organizations identify cybersecurity needs, evaluate solutions, and explain their value to customers. My technical work spans security operations, threat intelligence, detection engineering, and applied AI.",
     "cta": [
       { "label": "LinkedIn", "icon": "fab fa-linkedin", "url": "https://www.linkedin.com/in/rattanapol", "class": "btn-linkedin" },
       { "label": "GitHub", "icon": "fab fa-github", "url": "https://github.com/Ratanapol-Pon", "class": "btn-github" }
@@ -12,9 +12,9 @@
   },
   "about": {
     "paragraphsHtml": [
-      "I am a <strong>Cyber Security Business Development professional at JasTel Network</strong>, engaging security vendors and distributors, consulting clients on their needs, and translating technical capabilities into clear recommendations for technical and non-technical stakeholders.",
+      "I am a <strong>Cyber Security Business Development professional at JasTel Network</strong>, working with customers and vendors to evaluate solutions, develop sales campaigns, and coach sales teams on how to explain the value of security services.",
       "My technical foundation spans <strong>offensive and defensive security</strong>: HackTheBox and national CTF competitions, controlled RAT research, Splunk-based detection engineering, and cloud security log analysis with AWS WAF, CloudFront, and ELK.",
-      "I graduated from <strong>Mahidol University</strong> with a B.Sc. in Information and Communication Technology, majoring in Computer Network. I also work part-time with <strong>Limitless Academy</strong>, supporting practical and responsible AI training for mixed-experience audiences."
+      "I graduated from <strong>Mahidol University</strong> with a B.Sc. in Information and Communication Technology, majoring in Computer Network. At <strong>Limitless Academy</strong> and the <strong>AI FOR ALL Hackathon</strong>, I help people with different levels of experience put AI tools into practice."
     ]
   },
   "stats": [
@@ -31,8 +31,8 @@
       "period": "Jun 2026 - Present",
       "pointsHtml": [
         "Engage with national and international security vendors and distributors to evaluate and position cybersecurity solutions.",
-        "Consult with clients to identify security needs and map them to appropriate products and services, including <strong>EDR, XDR, NDR, OT security, MFA, VAPT, phishing simulation, awareness training, and SOC services</strong>.",
-        "Translate complex technical security concepts into clear, business-relevant recommendations for technical and non-technical stakeholders."
+        "Consult with clients to identify security needs and map them to appropriate products and services, including <strong>EDR, XDR, firewalls, MFA, vulnerability assessment and penetration testing, phishing simulation, awareness training, and managed SOC services</strong>.",
+        "Develop sales campaigns and sales enablement materials, and coach sales teams on how to explain the value of cybersecurity services to customers."
       ]
     },
     {
@@ -44,6 +44,21 @@
         "Support weekend delivery of professional training programs on the practical and responsible use of AI.",
         "Help participants understand technical AI concepts across a mixed-experience audience."
       ]
+    },
+    {
+      "title": "Hackathon Facilitator & AWS Quick Instructor",
+      "company": "AI FOR ALL Hackathon",
+      "period": "2026",
+      "pointsHtml": [
+        "Taught <strong>AWS Quick</strong> concepts online, led hands-on exercises, and helped participants troubleshoot.",
+        "Supported teams on-site as they worked through exercises and prepared prototypes and presentations."
+      ],
+      "photo": {
+        "src": "assets/ai-for-all-hackathon-2026.jpg",
+        "alt": "Rattanapol working through an exercise with a participant at the AI FOR ALL Hackathon",
+        "width": 840,
+        "height": 560
+      }
     },
     {
       "title": "Network and Security Intern",
@@ -68,13 +83,24 @@
       "tags": ["Python", "FastAPI", "Supabase/PostgreSQL", "Discord.py", "TypeScript/Deno", "Docker"]
     },
     {
-      "type": "Senior Project",
-      "title": "Anomaly Detection and Alerting System Utilizing Splunk Free License",
+      "type": "Personal Project",
+      "title": "CSOC SLA Management Dashboard",
+      "summary": "Tracks customer deadlines for opening security tickets and shows whether teams met them.",
+      "challenge": "Track ticket-opening deadlines that vary by customer and verify whether each case met its SLA.",
+      "actionHtml": "Combined SentinelOne alerts, case ownership, and BMC Remedyforce ticket records in a dashboard backed by Supabase.",
+      "evidenceHtml": "Added SLA countdowns and checked ticket records for creation timestamps.",
+      "outcomeHtml": "Flagged overdue cases and gave analysts a way to verify on-time ticket creation.",
+      "tags": ["SentinelOne", "BMC Remedyforce", "Supabase", "SLA Monitoring"]
+    },
+    {
+      "type": "Academic Research",
+      "title": "Enhancing Anomaly Detection and Usage Monitoring for Splunk Free SIEM",
+      "badge": "Accepted at ICACT 2027",
       "summary": "Built detections for phishing, denial-of-service, cryptojacking, and brute-force attacks using the Splunk free license.",
       "challenge": "Detect multiple attack patterns and give analysts useful context without relying on an enterprise Splunk license.",
       "actionHtml": "Designed detections for phishing, DoS, cryptojacking, and brute-force activity across endpoint and network telemetry.",
       "evidenceHtml": "Implemented Splunk searches, severity scoring, LINE and SMTP notifications, and event-history context.",
-      "outcomeHtml": "Built an analyst handoff workflow that included severity scores and event history.",
+      "outcomeHtml": "Built an analyst handoff workflow with severity scores and event history. The paper was accepted at the <a href=\"https://icact.org/\" target=\"_blank\" rel=\"noopener\">29th International Conference on Advanced Communications Technology (ICACT 2027)</a>.",
       "bodyHtml": "Designed and built a Splunk-based real-time monitoring system detecting <strong>phishing, DoS, cryptojacking, and brute-force attacks</strong> across endpoint and network telemetry. Implemented LINE and SMTP email alerting with severity scoring and event-history context for analyst handoff.",
       "tags": ["Splunk", "SIEM", "Python", "Anomaly Detection", "Network Security"]
     },

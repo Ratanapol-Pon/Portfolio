@@ -549,6 +549,14 @@ body {
 
 .tl-points strong { color: var(--text); }
 
+.tl-photo {
+  display: block;
+  width: min(100%, 420px);
+  height: auto;
+  margin-top: 1rem;
+  border-radius: var(--radius);
+}
+
 /* Projects */
 .projects-grid {
   display: grid;

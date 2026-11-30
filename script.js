@@ -68,6 +68,10 @@ function renderContent(c) {
           <ul class="tl-points">
             ${(e.pointsHtml || []).map(p => `<li>${p}</li>`).join('')}
           </ul>
+          ${e.photo ? `
+            <img class="tl-photo" src="${e.photo.src}" alt="${e.photo.alt}"
+              width="${e.photo.width}" height="${e.photo.height}" loading="lazy" decoding="async">
+          ` : ''}
         </div>
       </div>`).join('');
   }
